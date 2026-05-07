@@ -1,0 +1,18 @@
+{
+  "trained_on": "synthetic water quality dataset",
+  "normal_samples": 5000,
+  "anomaly_samples": 500,
+  "isolation_forest_accuracy": 0.9545454545454546,
+  "classifier_accuracy": 1.0,
+  "feature_importances": {
+    "ph": 0.09504252330661185,
+    "turbidity": 0.6443637436182259,
+    "tds": 0.21841542476613462,
+    "temperature": 0.04217830830902771
+  },
+  "contamination_patterns": [
+    "industrial_discharge",
+    "biological_contamination",
+    "sediment_runoff"
+  ]
+}
